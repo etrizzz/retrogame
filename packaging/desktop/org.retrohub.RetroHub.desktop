@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=RetroHub
+Comment=Install and play your legally owned classic PC games
+Comment[fr]=Installez et jouez à vos anciens jeux PC acquis légalement
+Exec=retrohub-gtk
+Icon=org.retrohub.RetroHub
+Terminal=false
+Categories=Game;Utility;
+Keywords=retro;games;wine;dosbox;
+StartupNotify=true
