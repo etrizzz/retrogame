@@ -1,0 +1,12 @@
+[package]
+name = "retrohub-detector"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+retrohub-core = { path = "../retrohub-core" }
+serde.workspace = true
+thiserror.workspace = true
+walkdir.workspace = true

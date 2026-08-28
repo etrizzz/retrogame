@@ -1,0 +1,15 @@
+Source: retrohub
+Section: games
+Priority: optional
+Maintainer: RetroHub contributors <maintainers@retrohub.invalid>
+Build-Depends: debhelper-compat (= 13), cargo, rustc, libgtk-4-dev, pkg-config
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://example.invalid/retrohub
+
+Package: retrohub
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Native manager for legally owned classic PC games
+ RetroHub scans, identifies, installs and launches classic PC games through
+ isolated, versioned runtime environments.

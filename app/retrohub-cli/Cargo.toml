@@ -1,0 +1,19 @@
+[package]
+name = "retrohub-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "retrohub"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+retrohub-database = { path = "../../crates/retrohub-database" }
+retrohub-detector = { path = "../../crates/retrohub-detector" }
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

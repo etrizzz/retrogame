@@ -1,0 +1,2 @@
+# Security policy
+Report vulnerabilities privately to `security@retrohub.invalid` until a real project contact replaces this bootstrap address. Do not attach copyrighted game files or personal logs. RetroHub treats every imported source as hostile, does not execute during scanning, never launches as root, and redacts diagnostic exports by design. Supported security fixes currently track the unreleased main branch.
